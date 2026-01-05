@@ -1,2 +1,7 @@
 helllllllo
+<<<<<<< HEAD
 worlllllllllllllld
+=======
+world
+Aws
+>>>>>>> feature-2
