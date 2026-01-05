@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 Helllllllo
 aws
+=======
+helllllllo
+worlllllllllllllld
+>>>>>>> feature-1

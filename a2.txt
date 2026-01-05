@@ -1,3 +1,7 @@
 hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh
+<<<<<<< HEAD
 llllllllllll
 
+=======
+oooooooooooooooooooooooo
+>>>>>>> feature-1
