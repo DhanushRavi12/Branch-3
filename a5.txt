@@ -1,6 +1,10 @@
 hhhhhhhhhhhhhhhhhhhhhhhhhhh
 ooooooooooooooooo
+<<<<<<< HEAD
 lllll4
 l
 0000
 000000000000000000000000000000
+=======
+llllllllll
+>>>>>>> feature-2

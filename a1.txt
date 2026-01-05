@@ -3,5 +3,10 @@ Helllllllo
 aws
 =======
 helllllllo
+<<<<<<< HEAD
 worlllllllllllllld
 >>>>>>> feature-1
+=======
+world
+Aws
+>>>>>>> feature-2
